@@ -1,12 +1,11 @@
 {
   "consecutive_fetch_failures": 2,
-  "fingerprint": "a037eb0ef2ec162f",
+  "fingerprint": "eb3bcb6e11821a1d",
   "rows": [
     "Fri 2026-12-04 Comp Pool 12:00-14:00",
     "Fri 2026-12-04 Dive Pool 06:00-08:00",
     "Fri 2026-12-04 Dive Pool 11:00-12:00",
     "Fri 2026-12-04 Dive Pool 16:00-18:00",
-    "Mon 2026-11-30 Comp Pool 12:00-14:00",
     "Mon 2026-11-30 Dive Pool 06:00-08:00",
     "Mon 2026-11-30 Dive Pool 11:00-12:00",
     "Mon 2026-11-30 Dive Pool 16:00-18:00",
@@ -26,6 +25,6 @@
     "Wed 2026-12-02 Dive Pool 11:00-12:00",
     "Wed 2026-12-02 Dive Pool 16:00-18:00"
   ],
-  "synced_at": "2026-11-30T01:39:25+00:00",
-  "wp_modified": "2026-11-30T01:10:20"
+  "synced_at": "2026-12-01T04:00:13+00:00",
+  "wp_modified": "2026-12-01T02:48:29"
 }
